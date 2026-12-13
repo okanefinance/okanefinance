@@ -1,0 +1,75 @@
+---
+layout: null
+title: Read Beside Privacy policy
+include_in_header: false
+permalink: /screen-translate/privacy/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Beside Privacy policy</title>
+<meta name="description" content="Privacy policy for Read Beside by Okane Software LLC.">
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 48rem; padding: 1.5rem; font: 1.05rem/1.65 system-ui, sans-serif; color: #19252f; background: #fff; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid #d7dde2; padding-bottom: 1rem; }
+a { color: #1458a4; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1 { line-height: 1.2; margin-top: 2rem; }
+h2 { line-height: 1.3; margin-top: 2rem; }
+li { margin-bottom: .5rem; }
+footer { border-top: 1px solid #d7dde2; margin-top: 2rem; padding-top: 1rem; font-size: .95rem; }
+@media (prefers-color-scheme: dark) { body { color: #e5ebf0; background: #14202a; } a { color: #9bc7ff; } }
+</style>
+</head>
+<body>
+<nav aria-label="Read Beside"><strong>Read Beside</strong><a href="{{ '/screen-translate/support/' | relative_url }}">Support</a><a href="{{ '/screen-translate/privacy/' | relative_url }}">Privacy</a></nav>
+{% capture page_body %}
+
+# Read Beside privacy policy
+
+Effective date: **December 12, 2026**<br>
+Operator: **Okane Software LLC**<br>
+Privacy contact: [mike.from.okane@gmail.com](mailto:mike.from.okane@gmail.com)
+
+Read Beside helps you read Chinese text in English. This policy explains how the app handles information when you use screen translation on your iPhone or iPad.
+
+## Screen content and translations
+
+You choose when to start sharing through Apple's system screen-sharing prompt. The app receives screen images, selects your reading area, recognizes visible text and produces an English translated image. Recognition and translation use Apple's on-device frameworks. The app does not upload these images or the original or translated text to our servers.
+
+Screen capture can include sensitive information visible in other apps. Choose your reading area carefully and stop sharing before opening private content. Cropping a reading area does not mean the system supplies only that area to the app. The app receives the full screen and crops it before recognizing text.
+
+The app does not create a saved screen recording, translation history or an account. During a session, images, recognized text, translations and a bounded translation cache are held in memory to display results and avoid repeated work. Stopping a session clears the app's current presentation and session cache and cancels pending work. This is ordinary application cleanup, not a promise of forensic erasure from operating-system memory or diagnostics.
+
+## Apple services and device information
+
+An internet connection may be required to download Apple's translation language models. Apple states that TranslationSession performs translations on your device. Apple may receive usage and performance measurements, such as the app's bundle identifier and the languages involved, without receiving the text being translated through those measurements. Apple's services and system diagnostics are governed by Apple's own privacy practices. See [Apple's TranslationSession documentation](https://developer.apple.com/documentation/translation/translationsession) and [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+
+The app does not include developer-operated advertising, tracking or analytics services. It does not request microphone or source-app audio capture.
+
+## Support messages
+
+If you contact us, we receive the information you choose to send, such as your email address, device/OS version and problem description. Send only the information needed to diagnose the issue. Do not send passwords, payment details, API keys or unredacted private screen content. We use your message to respond and investigate the problem. You can contact us to ask for access to your messages.
+
+We keep support emails until the sender asks us to delete them. To request deletion, email [mike.from.okane@gmail.com](mailto:mike.from.okane@gmail.com) from the address you used to contact us.
+
+## Your choices
+
+- Start capture only when you choose and approve the system prompt.
+- Stop the session in the app or close the floating Picture in Picture window when finished. Confirm that the system's capture indication ends before opening private content.
+- Keep the floating window outside your selected reading area to reduce capture feedback.
+- Remove the app to remove its application container. Language-model storage and operating-system records are controlled by Apple and your device settings.
+
+## Changes and contact
+
+We will update this policy when the app's data practices change. This page shows its effective date. Contact [mike.from.okane@gmail.com](mailto:mike.from.okane@gmail.com) with privacy questions. For setup and troubleshooting, visit [Read Beside support]({{ '/screen-translate/support/' | relative_url }}).
+
+{% endcapture %}
+<main>{{ page_body | markdownify }}</main>
+<footer>Read Beside · Okane Software LLC<br><a href="mailto:mike.from.okane@gmail.com">mike.from.okane@gmail.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+---
+layout: null
+title: Read Beside Support
+include_in_header: false
+permalink: /screen-translate/support/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Beside Support</title>
+<meta name="description" content="Support for Read Beside by Okane Software LLC.">
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 48rem; padding: 1.5rem; font: 1.05rem/1.65 system-ui, sans-serif; color: #19252f; background: #fff; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid #d7dde2; padding-bottom: 1rem; }
+a { color: #1458a4; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1 { line-height: 1.2; margin-top: 2rem; }
+h2 { line-height: 1.3; margin-top: 2rem; }
+li { margin-bottom: .5rem; }
+footer { border-top: 1px solid #d7dde2; margin-top: 2rem; padding-top: 1rem; font-size: .95rem; }
+@media (prefers-color-scheme: dark) { body { color: #e5ebf0; background: #14202a; } a { color: #9bc7ff; } }
+</style>
+</head>
+<body>
+<nav aria-label="Read Beside"><strong>Read Beside</strong><a href="{{ '/screen-translate/support/' | relative_url }}">Support</a><a href="{{ '/screen-translate/privacy/' | relative_url }}">Privacy</a></nav>
+{% capture page_body %}
+
+# Read Beside support
+
+Last updated: **December 12, 2026**
+
+Read Beside is operated by **Okane Software LLC**. Need help? Contact [mike.from.okane@gmail.com](mailto:mike.from.okane@gmail.com). Include your app version, device model, iOS/iPadOS version and a short description of what happened. Remove personal information from any screenshot before sending it. Never send an API key or password.
+
+## Start translating
+
+1. Use iOS or iPadOS 27 or later on a device with Picture in Picture support.
+2. Tap the sliders button to open **Translation settings**. Choose Simplified or Traditional Chinese and a reading area, then tap **Done**. The app displays **Apple on device** as its translation provider.
+3. Select **Prepare offline languages** if shown. Allow Apple's Chinese and English language download to finish while you have an internet connection.
+4. Select **Start screen translation** and approve the system screen-sharing prompt.
+5. When the preview appears, select **Float window**, then open the Chinese page or app you want to read.
+6. Scroll and tap in the original app. Read the English copy in the floating window. Keep that window outside the selected reading area.
+
+The English copy does not replace the original app's controls. Return to the original to follow links, press buttons or type.
+
+## The window is missing or will not float
+
+Keep the app's preview visible while starting Picture in Picture and wait for a translated image. Check whether another app already has a floating video window. If Picture in Picture is unavailable, the current device or context does not support this feature. Stop and retry rather than continuing an invisible capture session.
+
+## Translation is delayed, incomplete or wrong
+
+Pause scrolling briefly and make the source text larger if possible. Choose the correct Chinese script and a smaller reading area. Icons, cropped words, small labels and dense paragraphs can confuse recognition or truncate English. Check important information against the original.
+
+## Language preparation fails
+
+Keep the app open and check your connection and available storage, then retry Apple's language preparation. The required Chinese/English models must be installed before local translation starts. Once installed, live translation does not need a remote translation server.
+
+## The floating image repeats itself
+
+Move the floating window outside your selected reading area. If it still obscures the source or produces repeated copies, stop the session and report the reading area, orientation and device model. The app cannot guarantee that every system window is excluded from capture.
+
+## Stop or protect private information
+
+Pausing translation leaves screen sharing active. To end sharing, tap the **×** button (Stop session) in the app or close the floating Picture in Picture window. Confirm that the system's capture indication ends before opening private content. Restoring the floating window to the app is different from closing it. The app does not save a screen recording or translation history.
+
+## Is a Mac or another translation account required?
+
+No. Screen translation on your iPhone or iPad uses Apple on device. You do not need a Mac, an API key or a third-party translation account.
+
+## Which apps work?
+
+Ordinary visible Chinese text is the intended source. Protected content may be omitted, and capture availability can vary. The app does not promise support for every app, video or layout. No microphone or source-app audio capture is required.
+
+Read the [Read Beside privacy policy]({{ '/screen-translate/privacy/' | relative_url }}) for information about screen content and support messages.
+
+{% endcapture %}
+<main>{{ page_body | markdownify }}</main>
+<footer>Read Beside · Okane Software LLC<br><a href="mailto:mike.from.okane@gmail.com">mike.from.okane@gmail.com</a></footer>
+</body>
+</html>
